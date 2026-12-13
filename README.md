@@ -63,7 +63,7 @@ translate values and never keys, keep any `{0}` / `{1}` placeholders intact.
 
 Copy `Lang/en-US.json` to `Lang/<code>.json`, change the top-level block key and `0NATIVELANG`, then translate. No code change is needed in the mod — Quartz auto-registers any valid language file it finds.
 
-## Good to know
+## Notes
 
 This is an unofficial community project, not made by or affiliated with 7th Beat Games. For how Quartz
-uses AI tools and what to know before modding the game, see the [Quartz README](https://github.com/PrismMods/Quartz#good-to-know).
+uses AI tools and what to know before modding the game, see the [Quartz README](https://github.com/PrismMods/Quartz#notes).
