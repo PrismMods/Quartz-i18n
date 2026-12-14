@@ -1239,7 +1239,7 @@
     "KVQ_BIND_EMPTY": "This layout has no keys yet. Pick a layout first.",
     "KVQ_BIND_STOP": "Stop Binding",
     "KVQ_LOOK_HEADER": "3. Look",
-    "DESC_KVQ_THEME": "Colors for every key: the box, its outline, its text and the rain. Purple matches JipperResourcePack's key viewer.",
+    "DESC_KVQ_THEME": "Colors for every key: the box, its outline, its text and the rain.",
     "KVQ_THEME_QUARTZ": "Quartz",
     "KVQ_THEME_PURPLE": "Purple",
     "KVQ_THEME_OCEAN": "Ocean",

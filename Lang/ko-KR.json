@@ -1239,7 +1239,7 @@
     "KVQ_BIND_EMPTY": "이 레이아웃에는 아직 키가 없어요. 먼저 레이아웃을 골라 주세요.",
     "KVQ_BIND_STOP": "지정 멈추기",
     "KVQ_LOOK_HEADER": "3. 모양",
-    "DESC_KVQ_THEME": "모든 키의 색을 정해요. 상자, 테두리, 글자, 레인 색이 한 번에 바뀌어요. 보라는 JipperResourcePack 키뷰어와 같은 색이에요.",
+    "DESC_KVQ_THEME": "모든 키의 색을 정해요. 상자, 테두리, 글자, 레인 색이 한 번에 바뀌어요.",
     "KVQ_THEME_QUARTZ": "Quartz",
     "KVQ_THEME_PURPLE": "보라",
     "KVQ_THEME_OCEAN": "바다",
